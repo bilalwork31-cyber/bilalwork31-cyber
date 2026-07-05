@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 40" role="img" aria-label="Open source and research">
   <style>text { font-family: ui-monospace, SFMono-Regular, "Cascadia Code", Consolas, Menlo, monospace; font-size: 13px; }</style>
   <rect x="1" y="1" width="188" height="38" rx="9" fill="#161b22" stroke="#30363d"/>
-  <text x="16" y="25"><tspan fill="#d05549" font-weight="700">❯</tspan><tspan fill="#c9d1d9"> ls </tspan><tspan fill="#79c0ff">~/open-source</tspan></text>
+  <text x="16" y="25"><tspan fill="#d05549" font-weight="700">❯</tspan><tspan fill="#c9d1d9"> ls </tspan><tspan fill="#79c0ff">~/opensource</tspan></text>
 </svg>

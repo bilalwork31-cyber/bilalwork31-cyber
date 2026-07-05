@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 368" role="img" aria-label="Terminal running neofetch — Bilal Sharif: backend engineer. Focus: real-time systems, AI pipelines, financial logic. Lahore, UTC+5, remote. Status: available for work.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 368" role="img" aria-label="Terminal running neofetch. Bilal Sharif, backend engineer. Focus: realtime systems, AI pipelines, financial logic. Lahore, UTC+5, remote. Status: available for work.">
   <defs>
     <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#d05549"/>
@@ -52,7 +52,7 @@
   <text x="188" y="122" class="out o2"><tspan fill="url(#acc)" font-weight="700">bilal</tspan><tspan class="fg">@</tspan><tspan fill="url(#acc)" font-weight="700">prod</tspan></text>
   <rect x="188" y="132" width="150" height="1" fill="#30363d" class="out o2"/>
   <text x="188" y="158" class="out o3"><tspan class="key">role</tspan><tspan class="fg" x="300">backend engineer</tspan></text>
-  <text x="188" y="182" class="out o4"><tspan class="key">focus</tspan><tspan class="fg" x="300">real-time systems · AI pipelines · financial logic</tspan></text>
+  <text x="188" y="182" class="out o4"><tspan class="key">focus</tspan><tspan class="fg" x="300">realtime systems · AI pipelines · financial logic</tspan></text>
   <text x="188" y="206" class="out o5"><tspan class="key">stack</tspan><tspan class="fg" x="300">python · django · fastapi · postgres · redis</tspan></text>
   <text x="188" y="230" class="out o6"><tspan class="key">location</tspan><tspan class="fg" x="300">lahore · UTC+5 · remote</tspan></text>
   <text x="188" y="254" class="out o7"><tspan class="key">uptime</tspan><tspan class="fg" x="300">9 systems in production</tspan></text>

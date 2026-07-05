@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 232" role="img" aria-label="ragsearch.service, active. Retrieval augmented search over product catalogs: vector similarity, context aware query processing, multimodal search, and conversational answers.">
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, "Cascadia Code", Consolas, Menlo, monospace; }
+    .ttl { font-size: 15px; font-weight: 700; fill: #e6edf3 }
+    .st  { font-size: 12px; fill: #3fb950 }
+    .tag { font-size: 10.5px; letter-spacing: 1px; fill: #d05549; font-weight: 600 }
+    .b   { font-size: 13px; fill: #b1bac4 }
+    .q   { font-size: 12.5px; fill: #8b949e; font-style: italic }
+  </style>
+  <rect x="1" y="1" width="518" height="230" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <circle cx="28" cy="31" r="4.5" fill="#3fb950"/>
+  <text x="42" y="36" class="ttl">ragsearch.service</text>
+  <text x="492" y="35" text-anchor="end" class="st">active (running)</text>
+  <text x="42" y="64" class="tag">LANGCHAIN · PINECONE · GROQ</text>
+  <text x="42" y="94" class="b">Retrieval augmented search over product catalogs:</text>
+  <text x="42" y="114" class="b">vector similarity, context aware query processing,</text>
+  <text x="42" y="134" class="b">multimodal search, and conversational answers.</text>
+  <rect x="42" y="178" width="3" height="36" rx="1.5" fill="#d05549"/>
+  <text x="56" y="192" class="q">Keeping multi turn queries grounded in the right</text>
+  <text x="56" y="210" class="q">slice of the catalog.</text>
+</svg>

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 150" role="img" aria-label="Terminal sign-off: ping bilal replies within 24 hours. Connection to prod closed — the systems keep running.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 150" role="img" aria-label="Terminal sign off. ping bilal replies within 24 hours. Connection to prod closed. The systems keep running.">
   <style>
     text { font-family: ui-monospace, SFMono-Regular, "Cascadia Code", Consolas, "Liberation Mono", Menlo, monospace; font-size: 14px; }
     .dim { fill: #8b949e }
@@ -7,7 +7,7 @@
   </style>
   <rect x="20" y="6" width="800" height="138" rx="12" fill="#0d1117" stroke="#30363d"/>
   <text x="48" y="40"><tspan class="grn">bilal@prod</tspan><tspan class="dim">:~$ </tspan><tspan class="fg">ping bilal</tspan></text>
-  <text x="48" y="68"><tspan class="grn">PONG</tspan><tspan class="fg"> from lahore (UTC+5) — typical reply time: under 24h</tspan></text>
+  <text x="48" y="68"><tspan class="grn">PONG</tspan><tspan class="fg"> from lahore (UTC+5): typical reply time under 24h</tspan></text>
   <text x="48" y="96"><tspan class="grn">bilal@prod</tspan><tspan class="dim">:~$ </tspan><tspan class="fg">exit</tspan></text>
-  <text x="48" y="124" class="dim" font-style="italic">Connection to prod closed — the systems keep running.</text>
+  <text x="48" y="124" class="dim" font-style="italic">Connection to prod closed. The systems keep running.</text>
 </svg>

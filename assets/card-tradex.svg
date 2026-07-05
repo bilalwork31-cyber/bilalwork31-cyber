@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 232" role="img" aria-label="tradex.service, active. Multitenant trading platform: wallets, ledgers, order matching, liquidity logic, live market data, bot operations, every tenant behind hard permission boundaries.">
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, "Cascadia Code", Consolas, Menlo, monospace; }
+    .ttl { font-size: 15px; font-weight: 700; fill: #e6edf3 }
+    .st  { font-size: 12px; fill: #3fb950 }
+    .tag { font-size: 10.5px; letter-spacing: 1px; fill: #d05549; font-weight: 600 }
+    .b   { font-size: 13px; fill: #b1bac4 }
+    .q   { font-size: 12.5px; fill: #8b949e; font-style: italic }
+  </style>
+  <rect x="1" y="1" width="518" height="230" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <circle cx="28" cy="31" r="4.5" fill="#3fb950"/>
+  <text x="42" y="36" class="ttl">tradex.service</text>
+  <text x="492" y="35" text-anchor="end" class="st">active (running)</text>
+  <text x="42" y="64" class="tag">DJANGO REST · POSTGRESQL · REDIS · CELERY</text>
+  <text x="42" y="94" class="b">Multitenant trading platform: wallets, ledgers, order</text>
+  <text x="42" y="114" class="b">matching, liquidity logic, live market data, and bot</text>
+  <text x="42" y="134" class="b">operations, with every tenant behind hard permission</text>
+  <text x="42" y="154" class="b">boundaries.</text>
+  <rect x="42" y="178" width="3" height="36" rx="1.5" fill="#d05549"/>
+  <text x="56" y="192" class="q">Financial correctness under concurrency: no double</text>
+  <text x="56" y="210" class="q">spends, no silent ledger drift.</text>
+</svg>

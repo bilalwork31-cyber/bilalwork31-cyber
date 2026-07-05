@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 232" role="img" aria-label="Also shipped. ladybug.service: Slack monitoring agents that extract decisions and surface risk signals from daily activity. docpipeline.service: OCR, structured extraction, and vector search tuned for retrieval quality rather than raw similarity.">
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, "Cascadia Code", Consolas, Menlo, monospace; }
+    .ttl { font-size: 15px; font-weight: 700; fill: #e6edf3 }
+    .st  { font-size: 12px; fill: #3fb950 }
+    .b   { font-size: 13px; fill: #b1bac4 }
+  </style>
+  <rect x="1" y="1" width="518" height="230" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <circle cx="28" cy="31" r="4.5" fill="#3fb950"/>
+  <text x="42" y="36" class="ttl">ladybug.service</text>
+  <text x="492" y="35" text-anchor="end" class="st">active (running)</text>
+  <text x="42" y="66" class="b">Slack monitoring agents that extract decisions and</text>
+  <text x="42" y="86" class="b">surface risk signals from daily activity.</text>
+  <rect x="42" y="108" width="436" height="1" fill="#21262d"/>
+  <circle cx="28" cy="131" r="4.5" fill="#3fb950"/>
+  <text x="42" y="136" class="ttl">docpipeline.service</text>
+  <text x="492" y="135" text-anchor="end" class="st">active (running)</text>
+  <text x="42" y="166" class="b">OCR, structured extraction, and vector search tuned</text>
+  <text x="42" y="186" class="b">for retrieval quality rather than raw similarity.</text>
+</svg>
