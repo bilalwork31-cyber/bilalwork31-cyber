@@ -1,4 +1,4 @@
-<div align="center">
+[<div align="center">
 
 <img src="assets/hero.svg" width="100%" alt="bilal@prod terminal — Bilal Sharif, backend engineer. Real-time systems, AI pipelines, financial logic. Lahore · UTC+5 · remote. Status: available for work.">
 
@@ -159,3 +159,4 @@ I like owning things end to end — the data model, the deploy, and whatever bre
 <br/>
 
 </div>
+](https://pypi.org/project/fancydocx/0.1.0/)
