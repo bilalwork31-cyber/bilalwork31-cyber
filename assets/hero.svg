@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 368" role="img" aria-label="Terminal running neofetch — Bilal Sharif: backend engineer. Focus: real-time systems, AI pipelines, financial logic. Lahore, UTC+5, remote. Status: available for work.">
+  <defs>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d05549"/>
+      <stop offset="1" stop-color="#ff8a65"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, "Cascadia Code", Consolas, "Liberation Mono", Menlo, monospace; font-size: 14px; }
+    .dim { fill: #8b949e }
+    .fg  { fill: #c9d1d9 }
+    .key { fill: #d05549; font-weight: 600 }
+    .grn { fill: #7ee787 }
+    .type { opacity: 0; animation: on .01s linear forwards }
+    .t1{animation-delay:.5s}.t2{animation-delay:.64s}.t3{animation-delay:.78s}.t4{animation-delay:.92s}
+    .t5{animation-delay:1.06s}.t6{animation-delay:1.2s}.t7{animation-delay:1.34s}.t8{animation-delay:1.48s}
+    .out { opacity: 0; animation: rise .45s ease-out forwards }
+    .o1{animation-delay:1.9s}.o2{animation-delay:2.02s}.o3{animation-delay:2.14s}.o4{animation-delay:2.26s}
+    .o5{animation-delay:2.38s}.o6{animation-delay:2.5s}.o7{animation-delay:2.62s}.o8{animation-delay:2.74s}
+    .o9{animation-delay:2.92s}
+    .cur { animation: blink 1.2s step-end infinite }
+    .pulse { animation: pulse 2.4s ease-in-out infinite }
+    @keyframes on { to { opacity: 1 } }
+    @keyframes rise { from { opacity: 0; transform: translateY(6px) } to { opacity: 1; transform: translateY(0) } }
+    @keyframes blink { 0%, 100% { opacity: 1 } 50% { opacity: 0 } }
+    @keyframes pulse { 0%, 100% { opacity: 1 } 50% { opacity: .35 } }
+    @media (prefers-reduced-motion: reduce) {
+      .type, .out { animation: none; opacity: 1 }
+      .cur, .pulse { animation: none }
+    }
+  </style>
+
+  <!-- window chrome -->
+  <rect x="20" y="8" width="800" height="352" rx="12" fill="#0d1117"/>
+  <rect x="20" y="8" width="800" height="36" rx="12" fill="#161b22"/>
+  <rect x="20" y="26" width="800" height="18" fill="#161b22"/>
+  <circle cx="46" cy="26" r="6" fill="#ff5f56"/>
+  <circle cx="66" cy="26" r="6" fill="#ffbd2e"/>
+  <circle cx="86" cy="26" r="6" fill="#27c93f"/>
+  <text x="420" y="30" text-anchor="middle" class="dim" font-size="12">bilal@prod: ~</text>
+
+  <!-- typed command -->
+  <text x="48" y="78"><tspan class="grn">bilal@prod</tspan><tspan class="dim">:~$ </tspan><tspan class="fg type t1">n</tspan><tspan class="fg type t2">e</tspan><tspan class="fg type t3">o</tspan><tspan class="fg type t4">f</tspan><tspan class="fg type t5">e</tspan><tspan class="fg type t6">t</tspan><tspan class="fg type t7">c</tspan><tspan class="fg type t8">h</tspan></text>
+
+  <!-- monogram -->
+  <g class="out o1">
+    <rect x="48" y="108" width="104" height="104" rx="22" fill="#d05549" fill-opacity=".08" stroke="url(#acc)" stroke-width="2"/>
+    <text x="100" y="175" text-anchor="middle" font-size="40" font-weight="700" fill="url(#acc)">BS</text>
+  </g>
+
+  <!-- neofetch output -->
+  <text x="188" y="122" class="out o2"><tspan fill="url(#acc)" font-weight="700">bilal</tspan><tspan class="fg">@</tspan><tspan fill="url(#acc)" font-weight="700">prod</tspan></text>
+  <rect x="188" y="132" width="150" height="1" fill="#30363d" class="out o2"/>
+  <text x="188" y="158" class="out o3"><tspan class="key">role</tspan><tspan class="fg" x="300">backend engineer</tspan></text>
+  <text x="188" y="182" class="out o4"><tspan class="key">focus</tspan><tspan class="fg" x="300">real-time systems · AI pipelines · financial logic</tspan></text>
+  <text x="188" y="206" class="out o5"><tspan class="key">stack</tspan><tspan class="fg" x="300">python · django · fastapi · postgres · redis</tspan></text>
+  <text x="188" y="230" class="out o6"><tspan class="key">location</tspan><tspan class="fg" x="300">lahore · UTC+5 · remote</tspan></text>
+  <text x="188" y="254" class="out o7"><tspan class="key">uptime</tspan><tspan class="fg" x="300">9 systems in production</tspan></text>
+  <text x="188" y="278" class="out o8"><tspan class="key">status</tspan></text>
+  <g class="out o8">
+    <circle cx="306" cy="273" r="4.5" fill="#3fb950" class="pulse"/>
+    <text x="318" y="278" class="fg">available for work</text>
+  </g>
+
+  <!-- terminal colour strip -->
+  <g class="out o9">
+    <rect x="188" y="296" width="16" height="10" fill="#ff7b72"/>
+    <rect x="206" y="296" width="16" height="10" fill="#ffa657"/>
+    <rect x="224" y="296" width="16" height="10" fill="#d29922"/>
+    <rect x="242" y="296" width="16" height="10" fill="#7ee787"/>
+    <rect x="260" y="296" width="16" height="10" fill="#79c0ff"/>
+    <rect x="278" y="296" width="16" height="10" fill="#d2a8ff"/>
+    <rect x="296" y="296" width="16" height="10" fill="#a5d6ff"/>
+    <rect x="314" y="296" width="16" height="10" fill="#f0f6fc"/>
+  </g>
+
+  <!-- idle prompt -->
+  <text x="48" y="336" class="out o9"><tspan class="grn">bilal@prod</tspan><tspan class="dim">:~$</tspan></text>
+  <g class="out o9">
+    <rect x="172" y="323" width="9" height="17" fill="#c9d1d9" class="cur"/>
+  </g>
+
+  <rect x="20" y="8" width="800" height="352" rx="12" fill="none" stroke="#30363d"/>
+</svg>

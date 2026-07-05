@@ -1,76 +1,121 @@
 <div align="center">
 
-<br/>
+<img src="assets/hero.svg" width="100%" alt="bilal@prod terminal — Bilal Sharif, backend engineer. Real-time systems, AI pipelines, financial logic. Lahore · UTC+5 · remote. Status: available for work.">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" alt="Bilal Sharif — Backend · Real-time · AI Systems" width="100%">
-</picture>
-
-<sub><a href="https://bilalsharif.work">bilalsharif.work</a>&ensp;·&ensp;<a href="mailto:bilalwork31@gmail.com">bilalwork31@gmail.com</a>&ensp;·&ensp;<a href="https://www.linkedin.com/in/bilal-sharif">LinkedIn</a>&ensp;·&ensp;Lahore, UTC+5 · Remote</sub>
-
-<br/>
-<br/>
+<sub><a href="https://bilalsharif.work">bilalsharif.work</a>&ensp;·&ensp;<a href="mailto:bilalwork31@gmail.com">bilalwork31@gmail.com</a>&ensp;·&ensp;<a href="https://www.linkedin.com/in/bilal-sharif">LinkedIn</a></sub>
 
 </div>
 
-I build and operate the systems products depend on — APIs, real-time infrastructure, AI pipelines, and financial logic that has to stay correct under concurrent load.
+<br/>
+
+I build and operate the systems products depend on — APIs, real-time infrastructure, AI pipelines, and financial logic that has to stay correct under concurrent load. If it's complex, async, or hard to debug, it's mine.
 
 <br/>
 
-## Selected work
+<img src="assets/h-work.svg" height="38" alt="❯ ls ~/production — selected work">
 
-#### TradeX — multi-tenant trading core
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### TradeX — trading core
 
 <sub>DJANGO REST&ensp;·&ensp;POSTGRESQL&ensp;·&ensp;REDIS&ensp;·&ensp;CELERY</sub>
 
-Wallets, ledgers, order matching, liquidity logic, live market data, bot operations — every tenant behind hard permission boundaries. The defining constraint was financial correctness under concurrency: no double-spends, no silent ledger drift.
+Multi-tenant trading platform: wallets, ledgers, order matching, liquidity logic, live market data, bot operations — every tenant behind hard permission boundaries.
+
+> Financial correctness under concurrency: no double-spends, no silent ledger drift.
+
+</td>
+<td width="50%" valign="top">
 
 #### ChatsX — inbox infrastructure
 
 <sub>DJANGO CHANNELS&ensp;·&ensp;REDIS&ensp;·&ensp;REACT&ensp;·&ensp;OPENAI</sub>
 
-WebSocket-first customer inbox: Meta channel integration, LLM-assisted reply drafting, RAG over conversation history, live operator dashboards. The hardest problem was routing streamed LLM output to the correct concurrent session across async layers.
+WebSocket-first customer inbox: Meta channel integration, LLM-assisted reply drafting, RAG over conversation history, live operator dashboards.
+
+> Streaming LLM output into the right concurrent session, across async layers, without collision.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 #### DroidFlow — automation engine
 
-<sub>FASTAPI&ensp;·&ensp;PLAYWRIGHT&ensp;·&ensp;PYTHON&ensp;·&ensp;TASK QUEUES</sub>
+<sub>FASTAPI&ensp;·&ensp;PLAYWRIGHT&ensp;·&ensp;TASK QUEUES</sub>
 
-Stateful, resumable task flows: browser automation, API orchestration, background jobs, and operator tooling to observe and re-trigger anything. Crash recovery meant genuine state resumption, not blind retries.
+Stateful, resumable task flows: browser automation, API orchestration, background jobs, and operator tooling to observe and re-trigger anything.
+
+> Crash recovery as genuine state resumption — not blind retries.
+
+</td>
+<td width="50%" valign="top">
 
 #### Erixa — WhatsApp commerce
 
 <sub>FASTAPI&ensp;·&ensp;CLAUDE VISION&ensp;·&ensp;OCR&ensp;·&ensp;WHATSAPP API</sub>
 
-Shopify-connected order processing over WhatsApp: payment-screenshot validation, document parsing, per-merchant logic isolation. The bar was AI validation reliable enough to sit next to a payment decision.
+Shopify-connected order processing over WhatsApp: payment-screenshot validation, document parsing, per-merchant logic isolation.
 
-#### Voice agent system — AI calls for logistics
+> AI validation reliable enough to sit next to a payment decision.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### Voice agents — logistics calls
 
 <sub>RETELL AI&ensp;·&ensp;REAL-TIME TESTING&ensp;·&ensp;DATA EXTRACTION</sub>
 
-AI voice agents that handle truck-driver calls end to end: agent configuration management, real-time call testing, and structured data extraction from live conversations, built on the Retell AI voice API.
+AI voice agents handling truck-driver calls end to end: agent configuration management, real-time call testing, structured data extraction from live conversations.
 
-#### Product search RAG — context-aware retrieval
+> Structured data out of unstructured, real-time speech.
 
-<sub>PYTHON&ensp;·&ensp;LANGCHAIN&ensp;·&ensp;PINECONE&ensp;·&ensp;GROQ</sub>
+</td>
+<td width="50%" valign="top">
 
-Retrieval-augmented search over product catalogs: vector similarity through Pinecone, context-aware query processing, multi-modal search, conversational answers. The work that mattered was context management — keeping multi-turn queries grounded in the right slice of the catalog.
+#### Product search RAG
 
-#### AI Gallery Genie — on-device photo intelligence
+<sub>LANGCHAIN&ensp;·&ensp;PINECONE&ensp;·&ensp;GROQ</sub>
+
+Retrieval-augmented search over product catalogs: vector similarity, context-aware query processing, multi-modal search, conversational answers.
+
+> Keeping multi-turn queries grounded in the right slice of the catalog.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### AI Gallery Genie — photo intelligence
 
 <sub>FLUTTER&ensp;·&ensp;ML KIT&ensp;·&ensp;FACENET&ensp;·&ensp;STABLE DIFFUSION</sub>
 
-Privacy-focused Flutter photo gallery: object detection and face recognition on-device (Google ML Kit, FaceNet), U-Net segmentation for masking, and Stable Diffusion-backed photo editing. Recognition and masking stay local; only the edit step calls out.
+Privacy-focused gallery: on-device object detection and face recognition, U-Net segmentation for masking, Stable Diffusion-backed photo editing.
+
+> Recognition and masking stay local; only the edit step calls out.
+
+</td>
+<td width="50%" valign="top">
+
+#### Also shipped
+
+<sub>AGENTS&ensp;·&ensp;PIPELINES</sub>
+
+**LadybugWorth** — Slack-monitoring agents that extract decisions and surface risk signals from daily activity.
+
+**Document pipelines** — OCR, structured extraction, and vector search tuned for retrieval quality rather than raw similarity.
+
+</td>
+</tr>
+</table>
 
 <br/>
 
-<sub>ALSO SHIPPED</sub>
-
-**LadybugWorth** — Slack-monitoring agents that extract decisions and surface risk signals from daily activity. &ensp;**Document pipelines** — OCR, structured extraction, and vector search tuned for retrieval quality rather than raw similarity.
-
-<br/>
-
-## Open source & research
+<img src="assets/h-oss.svg" height="38" alt="❯ ls ~/open-source — open source and research">
 
 #### fancydocx — Word to pixel-faithful HTML
 
@@ -86,13 +131,13 @@ End-to-end pipeline that distills Claude Opus reasoning and agent trajectories i
 
 <br/>
 
-## How I work
+<img src="assets/h-how.svg" height="38" alt="❯ man bilal — how I work">
 
 I like owning things end to end — the data model, the deploy, and whatever breaks at 2am. Shipping is the easy part; most of what I know comes from operating systems after they ship, which is why I care about clear logs, boring failure modes, and writing decisions down while they're still cheap to reverse. If the next engineer has to ask me what I meant, I didn't finish the job.
 
 <br/>
 
-## Tools
+<img src="assets/h-stack.svg" height="38" alt="❯ echo $STACK — tools">
 
 **Backend** — Python (Django, DRF, FastAPI), Node.js, TypeScript
 
@@ -104,11 +149,13 @@ I like owning things end to end — the data model, the deploy, and whatever bre
 
 <br/>
 
----
-
 <div align="center">
-<br/>
+
+<img src="assets/footer.svg" width="100%" alt="Terminal sign-off — ping bilal: replies within 24 hours. Connection to prod closed; the systems keep running.">
+
 <sub>Open to remote full-time roles and long-term engagements&ensp;·&ensp;<a href="mailto:bilalwork31@gmail.com">bilalwork31@gmail.com</a></sub>
+
 <br/>
 <br/>
+
 </div>
