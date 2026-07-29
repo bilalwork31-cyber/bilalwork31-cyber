@@ -1,12 +1,17 @@
 <div align="center">
 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3200&pause=900&color=5E81AC&center=true&vCenter=true&width=620&height=45&lines=Full+stack+engineer;System+design+%26+realtime+infrastructure;AI+pipelines+%26+financial+logic;If+it+isn't+clean%2C+it+isn't+finished." alt="Full stack engineer. System design and realtime infrastructure. AI pipelines and financial logic." />
+
 ### Bilal Sharif
 
-Full stack engineer. System design, realtime infrastructure, AI pipelines, financial logic.
+<a href="https://bilalsharif.work"><img src="https://img.shields.io/badge/bilalsharif.work-2E3440?style=for-the-badge&logo=firefoxbrowser&logoColor=88C0D0" alt="Website" /></a>
+<a href="mailto:bilalwork31@gmail.com"><img src="https://img.shields.io/badge/Email-2E3440?style=for-the-badge&logo=maildotru&logoColor=BF616A" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/bilal-sharif"><img src="https://img.shields.io/badge/LinkedIn-2E3440?style=for-the-badge&logo=linkedin&logoColor=5E81AC" alt="LinkedIn" /></a>
 
-Lahore&ensp;·&ensp;UTC+5&ensp;·&ensp;Remote
-
-<sub><a href="https://bilalsharif.work">bilalsharif.work</a>&ensp;·&ensp;<a href="mailto:bilalwork31@gmail.com">bilalwork31@gmail.com</a>&ensp;·&ensp;<a href="https://www.linkedin.com/in/bilal-sharif">LinkedIn</a></sub>
+<img src="https://img.shields.io/badge/Lahore-4C566A?style=flat-square&logo=googlemaps&logoColor=A3BE8C" alt="Lahore" />
+<img src="https://img.shields.io/badge/UTC%2B5-4C566A?style=flat-square&logo=clockify&logoColor=EBCB8B" alt="UTC+5" />
+<img src="https://img.shields.io/badge/Remote-4C566A?style=flat-square&logo=protondrive&logoColor=88C0D0" alt="Remote" />
+<img src="https://img.shields.io/badge/Available_for_work-A3BE8C?style=flat-square&logoColor=2E3440" alt="Available for work" />
 
 </div>
 
@@ -20,19 +25,19 @@ I build and operate the systems products depend on: APIs, realtime infrastructur
 
 #### [cauli](https://github.com/bilalsharif/cauli) &nbsp;·&nbsp; distributed task queue for Python, written in Rust
 
-<sub>RUST&ensp;·&ensp;PYTHON&ensp;·&ensp;REDIS&ensp;·&ensp;APACHE 2.0</sub>
+<img src="https://img.shields.io/badge/Rust-CE422B?style=flat-square&logo=rust&logoColor=white" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white" /> <img src="https://img.shields.io/badge/Apache_2.0-5E81AC?style=flat-square" /> <img src="https://img.shields.io/badge/status-alpha-EBCB8B?style=flat-square" />
 
 The Celery programming model on a Rust core. Scheduling, dispatch, retries, and dead letter handling run in a single static worker binary, while the decorator API stays the one you already write against. Built for predictable memory and real backpressure under sustained load.
 
 #### [fancydocx](https://pypi.org/project/fancydocx/) &nbsp;·&nbsp; Word to pixel faithful HTML
 
-<sub>PYTHON&ensp;·&ensp;ZERO DEPENDENCIES&ensp;·&ensp;OOXML&ensp;·&ensp;PYPI</sub>
+<img src="https://img.shields.io/pypi/v/fancydocx?style=flat-square&color=3776AB&label=pypi" /> <img src="https://img.shields.io/pypi/dm/fancydocx?style=flat-square&color=88C0D0&label=downloads" /> <img src="https://img.shields.io/badge/dependencies-zero-A3BE8C?style=flat-square" /> <img src="https://img.shields.io/badge/OOXML-4C566A?style=flat-square" />
 
 An Office Open XML parser written from scratch: tables, floating shapes, themes, embedded font recovery, and typography with correct metrics. Ships with a parallel batch CLI and a verification harness that scores visual fidelity against Word's own rendering. `pip install fancydocx`
 
 #### QCA &nbsp;·&nbsp; a coding agent trained on a free GPU
 
-<sub>QWEN2.5-CODER-7B&ensp;·&ensp;QLORA&ensp;·&ensp;GGUF&ensp;·&ensp;KAGGLE 2×T4</sub>
+<img src="https://img.shields.io/badge/Qwen2.5_Coder_7B-6236FF?style=flat-square&logo=alibabadotcom&logoColor=white" /> <img src="https://img.shields.io/badge/QLoRA-BF616A?style=flat-square" /> <img src="https://img.shields.io/badge/GGUF-4C566A?style=flat-square" /> <img src="https://img.shields.io/badge/Kaggle_2%C3%97T4-20BEFF?style=flat-square&logo=kaggle&logoColor=white" />
 
 An end to end pipeline that distills frontier model reasoning and agent trajectories into Qwen2.5-Coder-7B: data construction, QLoRA training inside Kaggle's free tier, evaluation, quantized export, and an OpenAI compatible endpoint. The deployed 7B model drives a live agent loop, exploring a repository, reading files, running tests, and editing source.
 
@@ -46,17 +51,45 @@ I like owning things end to end: the data model, the deploy, and whatever breaks
 
 ## Stack
 
-**Systems**&ensp;Rust, Python, TypeScript, Node.js
+<div align="center">
 
-**Backend**&ensp;Django, DRF, FastAPI
+<sub>**SYSTEMS**</sub><br/>
+<img src="https://img.shields.io/badge/Rust-CE422B?style=for-the-badge&logo=rust&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" />
 
-**Data and infra**&ensp;PostgreSQL, Redis, MongoDB, Celery, Docker, Nginx, Linux, AWS
+<sub>**BACKEND**</sub><br/>
+<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
+<img src="https://img.shields.io/badge/DRF-A30000?style=for-the-badge&logo=django&logoColor=white" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
 
-**Frontend**&ensp;React, Next.js
+<sub>**DATA AND INFRA**</sub><br/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+<img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=2E3440" />
+<img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
+
+<sub>**FRONTEND**</sub><br/>
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=2E3440" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+
+</div>
 
 **When the documentation runs out**&ensp;reverse engineering, protocol recovery, production debugging
 
 <br/>
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=bilalsharif&show_icons=true&hide_border=true&bg_color=00000000&title_color=5E81AC&text_color=8FBCBB&icon_color=BF616A" height="150" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bilalsharif&layout=compact&hide_border=true&bg_color=00000000&title_color=5E81AC&text_color=8FBCBB" height="150" alt="Top languages" />
+
+</div>
 
 ***
 
