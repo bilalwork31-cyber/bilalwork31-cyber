@@ -82,15 +82,6 @@ I like owning things end to end: the data model, the deploy, and whatever breaks
 
 **When the documentation runs out**&ensp;reverse engineering, protocol recovery, production debugging
 
-<br/>
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=bilalsharif&show_icons=true&hide_border=true&bg_color=00000000&title_color=5E81AC&text_color=8FBCBB&icon_color=BF616A" height="150" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bilalsharif&layout=compact&hide_border=true&bg_color=00000000&title_color=5E81AC&text_color=8FBCBB" height="150" alt="Top languages" />
-
-</div>
-
 ***
 
 <div align="center">
