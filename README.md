@@ -5,6 +5,7 @@
        alt="Full stack engineer. Full production ownership: frontend, backend, DevOps, AI/ML, security. On-call for production incidents. AI-accelerated delivery." />
 </p>
 
+
 ### Bilal Sharif
 
 <a href="https://bilalsharif.work"><img src="https://img.shields.io/badge/bilalsharif.work-2E3440?style=for-the-badge&logo=firefoxbrowser&logoColor=88C0D0" alt="Website" /></a>
