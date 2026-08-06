@@ -1,7 +1,7 @@
 <div align="center">
      
 <p align="center">
-  <img src="./assets/banner.svg" width="700"
+  <img src="./assets/banner_1.svg" width="700"
 </p>
 
 
