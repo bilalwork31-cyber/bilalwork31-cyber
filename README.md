@@ -2,7 +2,6 @@
      
 <p align="center">
   <img src="./assets/banner.svg" width="700"
-       alt="Full stack engineer. Full production ownership: frontend, backend, DevOps, AI/ML, security. On-call for production incidents. AI-accelerated delivery." />
 </p>
 
 
