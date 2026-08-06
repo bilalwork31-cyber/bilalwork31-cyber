@@ -5,6 +5,6 @@
     .l2 { font: 500 15px 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace; fill: #8B949E; }
   </style>
   <text x="350" y="34" text-anchor="middle" class="l1">Full stack engineer</text>
-  <text x="350" y="64" text-anchor="middle" class="l2">Full production ownership — frontend · backend · DevOps · AI/ML · security</text>
+  <text x="350" y="64" text-anchor="middle" class="l2">Full product ownership — frontend · backend · DevOps · AI/ML · security</text>
   <text x="350" y="90" text-anchor="middle" class="l2">On-call for production incidents · AI-accelerated delivery</text>
 </svg>
