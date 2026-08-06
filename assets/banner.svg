@@ -1,11 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="700" height="110" viewBox="0 0 700 110" role="img"
      aria-label="Full stack engineer with full production ownership across frontend, backend, DevOps, AI/ML and security.">
   <style>
-    .l1 { font: 600 24px 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace; fill: #5E81AC; }
-    .l2 { font: 500 15px 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace; fill: #7B88A1; }
-    .l3 { font: 500 15px 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace; fill: #7B88A1; }
+    .l1 { font: 600 24px 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace; fill: #F78166; }
+    .l2 { font: 500 15px 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace; fill: #8B949E; }
   </style>
   <text x="350" y="34" text-anchor="middle" class="l1">Full stack engineer</text>
   <text x="350" y="64" text-anchor="middle" class="l2">Full production ownership — frontend · backend · DevOps · AI/ML · security</text>
-  <text x="350" y="90" text-anchor="middle" class="l3">On-call for production incidents · AI-accelerated delivery</text>
+  <text x="350" y="90" text-anchor="middle" class="l2">On-call for production incidents · AI-accelerated delivery</text>
 </svg>
