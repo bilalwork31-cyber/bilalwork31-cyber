@@ -1,6 +1,16 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3200&pause=900&color=5E81AC&center=true&vCenter=true&width=620&height=45&lines=Full+stack+engineer;System+design+%26+realtime+infrastructure;AI+pipelines+%26+financial+logic;If+it+isn't+clean%2C+it+isn't+finished." alt="Full stack engineer. System design and realtime infrastructure. AI pipelines and financial logic." />
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="110" viewBox="0 0 700 110" role="img"
+     aria-label="Full stack engineer with full production ownership across frontend, backend, DevOps, AI/ML and security.">
+  <style>
+    .l1 { font: 600 24px 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace; fill: #5E81AC; }
+    .l2 { font: 500 15px 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace; fill: #7B88A1; }
+    .l3 { font: 500 15px 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace; fill: #7B88A1; }
+  </style>
+  <text x="350" y="34" text-anchor="middle" class="l1">Full stack engineer</text>
+  <text x="350" y="64" text-anchor="middle" class="l2">Full production ownership — frontend · backend · DevOps · AI/ML · security</text>
+  <text x="350" y="90" text-anchor="middle" class="l3">On-call for production incidents · AI-accelerated delivery</text>
+</svg>
 
 ### Bilal Sharif
 
