@@ -30,7 +30,7 @@ I build and operate the systems products depend on: APIs, realtime infrastructur
 
 <img src="https://img.shields.io/badge/Rust-CE422B?style=flat-square&logo=rust&logoColor=white" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white" /> <img src="https://img.shields.io/badge/Apache_2.0-5E81AC?style=flat-square" /> <img src="https://img.shields.io/badge/status-alpha-EBCB8B?style=flat-square" />
 
-The Celery programming model on a Rust core. Scheduling, dispatch, retries, and dead letter handling run in a single static worker binary, while the decorator API stays the one you already write against. Built for predictable memory and real backpressure under sustained load.
+High-throughput Python task queue powered by Rust. Lower memory usage, real backpressure, and benchmarks against Celery, Dramatiq, Taskiq, and ARQ.
 
 #### [fancydocx](https://pypi.org/project/fancydocx/) &nbsp;·&nbsp; Word to pixel faithful HTML
 
