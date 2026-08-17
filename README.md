@@ -26,7 +26,7 @@ I build and operate the systems products depend on: APIs, realtime infrastructur
 
 ## Open source
 
-#### [Cauli - distributed task queue for Python, written in Rust](https://github.com/bilalwork31-cyber/Cauli) &nbsp;·&nbsp; distributed task queue for Python, written in Rust
+#### [Cauli — Rust-powered distributed task queue for Python](https://github.com/bilalwork31-cyber/Cauli) &nbsp;·&nbsp; High-throughput, process-isolated Python workers built for I/O-heavy and CPU-bound workloads.
 
 <img src="https://img.shields.io/badge/Rust-CE422B?style=flat-square&logo=rust&logoColor=white" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white" /> <img src="https://img.shields.io/badge/Apache_2.0-5E81AC?style=flat-square" /> <img src="https://img.shields.io/badge/status-alpha-EBCB8B?style=flat-square" />
 
