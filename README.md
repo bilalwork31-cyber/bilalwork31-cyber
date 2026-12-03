@@ -1,9 +1,8 @@
 <div align="center">
-     
-<p align="center">
-  <img src="./assets/banner_2.svg" width="700"
-</p>
 
+<p align="center">
+  <img src="./assets/banner_2.svg" width="700" />
+</p>
 
 ### Bilal Sharif
 
@@ -20,79 +19,45 @@
 
 ***
 
-I build and operate the systems products depend on: APIs, realtime infrastructure, AI pipelines, and financial logic that has to stay correct under concurrent load. I work across the stack, from the data model to the deploy, and I design for the failure cases before I design for the happy path. If it's complex, async, or hard to debug, it's mine.
+I build the systems products depend on: APIs, realtime infrastructure, AI pipelines, and financial logic that has to stay correct under concurrent load. I profile before I optimize, and I design for the failure cases before the happy path.
 
-<br/>
+## Proof
+
+| | Result | Link |
+|---|---|---|
+| **Laravel Rust**, merged by Taylor Otwell | Typed validation 6.6x faster. 10 KB JSON POST: 709 to 1,553 req/s | [PR #743](https://github.com/laravel/rust-framework/pull/743) |
+| **Cauli**, my Rust task queue for Python | 31,712 tasks/s vs Celery's 4,462. 0 tasks lost on `kill -9` | [repo](https://github.com/bilalwork31-cyber/Cauli) |
+| **fancydocx**, Word to HTML | OOXML parser written from scratch, zero dependencies | [PyPI](https://pypi.org/project/fancydocx/) |
 
 ## Open source
 
-#### [Cauli — Rust-powered distributed task queue for Python](https://github.com/bilalwork31-cyber/Cauli) &nbsp;·&nbsp; High-throughput, process-isolated Python workers built for I/O-heavy and CPU-bound workloads.
+#### [Cauli](https://github.com/bilalwork31-cyber/Cauli): Rust powered distributed task queue for Python
 
 <img src="https://img.shields.io/badge/Rust-CE422B?style=flat-square&logo=rust&logoColor=white" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white" /> <img src="https://img.shields.io/badge/Apache_2.0-5E81AC?style=flat-square" /> <img src="https://img.shields.io/badge/status-alpha-EBCB8B?style=flat-square" />
 
-High-throughput Python task queue powered by Rust. Lower memory usage, real backpressure, and benchmarks against Celery, Dramatiq, Taskiq, and ARQ.
+| Measurement | Cauli | Others |
+|---|---|---|
+| No-op dispatch, tasks/s | 31,712 async | Dramatiq 11,407, Celery 4,462 |
+| Memory, 10,000 tasks in flight | 152 MiB | Celery gevent 326 MiB |
+| `kill -9` mid run, tasks lost | 0 | Celery 8, Dramatiq 24, arq 43 |
 
-#### [fancydocx](https://pypi.org/project/fancydocx/) &nbsp;·&nbsp; Word to pixel faithful HTML
+#### [fancydocx](https://pypi.org/project/fancydocx/): Word to pixel faithful HTML
 
-<img src="https://img.shields.io/pypi/v/fancydocx?style=flat-square&color=3776AB&label=pypi" /> <img src="https://img.shields.io/pypi/dm/fancydocx?style=flat-square&color=88C0D0&label=downloads" /> <img src="https://img.shields.io/badge/dependencies-zero-A3BE8C?style=flat-square" /> <img src="https://img.shields.io/badge/OOXML-4C566A?style=flat-square" />
+<img src="https://img.shields.io/pypi/v/fancydocx?style=flat-square&color=3776AB&label=pypi" /> <img src="https://img.shields.io/pypi/dm/fancydocx?style=flat-square&color=88C0D0&label=downloads" /> <img src="https://img.shields.io/badge/dependencies-zero-A3BE8C?style=flat-square" />
 
-An Office Open XML parser written from scratch: tables, floating shapes, themes, embedded font recovery, and typography with correct metrics. Ships with a parallel batch CLI and a verification harness that scores visual fidelity against Word's own rendering. `pip install fancydocx`
+Tables, floating shapes, themes, embedded font recovery, and correct typography metrics. A verification harness scores visual fidelity against Word's own rendering. `pip install fancydocx`
 
-#### QCA &nbsp;·&nbsp; a coding agent trained on a free GPU
+#### [QCA](https://github.com/bilalwork31-cyber/Qwen2.5-Coder-7B-finetuned-): a coding agent trained on a free GPU
 
-<img src="https://img.shields.io/badge/Qwen2.5_Coder_7B-6236FF?style=flat-square&logo=alibabadotcom&logoColor=white" /> <img src="https://img.shields.io/badge/QLoRA-BF616A?style=flat-square" /> <img src="https://img.shields.io/badge/GGUF-4C566A?style=flat-square" /> <img src="https://img.shields.io/badge/Kaggle_2%C3%97T4-20BEFF?style=flat-square&logo=kaggle&logoColor=white" />
-
-An end to end pipeline that distills frontier model reasoning and agent trajectories into Qwen2.5-Coder-7B: data construction, QLoRA training inside Kaggle's free tier, evaluation, quantized export, and an OpenAI compatible endpoint. The deployed 7B model drives a live agent loop, exploring a repository, reading files, running tests, and editing source.
-
-<br/>
-
-## How I work
-
-I like owning things end to end: the data model, the deploy, and whatever breaks at 2am. Shipping is the easy part. Most of what I know comes from operating systems after they ship, which is why I care about clear logs, boring failure modes, and writing decisions down while they're still cheap to reverse. If the next engineer has to ask me what I meant, I didn't finish the job.
-
-<br/>
+Distills frontier model agent trajectories into Qwen2.5-Coder-7B with QLoRA on Kaggle's free 2×T4, exports GGUF, and drives a live agent loop that reads files, runs tests and edits source.
 
 ## Stack
 
-<div align="center">
-
-<sub>**SYSTEMS**</sub><br/>
-<img src="https://img.shields.io/badge/Rust-CE422B?style=for-the-badge&logo=rust&logoColor=white" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-
-<sub>**BACKEND**</sub><br/>
-<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
-<img src="https://img.shields.io/badge/DRF-A30000?style=for-the-badge&logo=django&logoColor=white" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-
-<sub>**DATA AND INFRA**</sub><br/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=2E3440" />
-<img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
-
-<sub>**FRONTEND**</sub><br/>
-<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=2E3440" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-
-</div>
-
-**When the documentation runs out**&ensp;reverse engineering, protocol recovery, production debugging
+Rust · Python · TypeScript · Django · FastAPI · PostgreSQL · Redis · Celery · Docker · AWS · React · Next.js
 
 ***
 
 <div align="center">
-
-<sub>If it isn't clean, it isn't finished.</sub>
-
-<br/>
-<br/>
 
 <sub>Open to remote full time roles and long term engagements&ensp;·&ensp;<a href="mailto:bilalwork31@gmail.com">bilalwork31@gmail.com</a></sub>
 
