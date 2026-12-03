@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="700" height="110" viewBox="0 0 700 110" role="img"
-     aria-label="Full stack engineer with full production ownership across frontend, backend, DevOps, AI/ML and security.">
+     aria-label="Senior Software Engineer: backend, AI engineering and AI infrastructure, owning production from data model to deploy.">
   <style>
     .l1 { font: 600 24px 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace; fill: #F78166; }
     .l2 { font: 500 15px 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace; fill: #8B949E; }
   </style>
-  <text x="350" y="34" text-anchor="middle" class="l1">Full stack engineer</text>
-  <text x="350" y="64" text-anchor="middle" class="l2">Full product ownership — frontend · backend · DevOps · AI/ML · security</text>
-  <text x="350" y="90" text-anchor="middle" class="l2">On-call for production incidents · AI-accelerated delivery</text>
+  <text x="350" y="34" text-anchor="middle" class="l1">Senior Software Engineer</text>
+  <text x="350" y="64" text-anchor="middle" class="l2">Backend · AI engineering · AI infrastructure</text>
+  <text x="350" y="90" text-anchor="middle" class="l2">Production ownership, from data model to deploy</text>
 </svg>
